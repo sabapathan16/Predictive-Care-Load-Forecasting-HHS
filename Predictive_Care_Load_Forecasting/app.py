@@ -20,7 +20,12 @@ df[target] = pd.to_numeric(
     errors="coerce"
 )
 
-valid = df.dropna(subset=[target]).sort_values("Date")
+df["Date"] = pd.to_datetime(df["Date"], errors="coerce")
+
+valid = (
+    df.dropna(subset=[target, "Date"])
+    .sort_values("Date")
+)
 last = valid.iloc[-1]
 a, b, c = st.columns(3)
 a.metric("Latest HHS care load", f"{last[target]:,.0f}")
