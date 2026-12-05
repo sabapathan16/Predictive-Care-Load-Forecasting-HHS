@@ -2,6 +2,13 @@
 
 **A Machine Learning Project for Forecasting Children in HHS Care**
 
+## 🚀 Live Demo
+
+Explore the deployed dashboard:
+
+[Open Predictive Care Load Forecasting Dashboard](https://predictive-care-load-forecasting-hhs-dbgspgaeqkv4dzdkfrpxhk.streamlit.app/)
+
+
 ## 1. Project Overview
 
 This project focuses on analyzing historical data from the U.S. Department of Health and Human Services (HHS) Unaccompanied Alien Children Program to forecast future care-load requirements.
