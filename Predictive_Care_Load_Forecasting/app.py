@@ -13,6 +13,13 @@ if not os.path.exists(clean_path):
     st.stop()
 df = pd.read_csv(clean_path, parse_dates=["Date"])
 target = "Children in HHS Care"
+
+# Convert comma-formatted values into numeric values
+df[target] = pd.to_numeric(
+    df[target].astype(str).str.replace(",", "", regex=False),
+    errors="coerce"
+)
+
 valid = df.dropna(subset=[target]).sort_values("Date")
 last = valid.iloc[-1]
 a, b, c = st.columns(3)
