@@ -6,7 +6,7 @@ import plotly.express as px
 st.set_page_config(page_title="UAC Care Load Forecast", layout="wide")
 st.title("Predictive Forecasting of Care Load & Placement Demand")
 st.caption("HHS Unaccompanied Alien Children Program — exploratory dashboard")
-clean_path = "outputs/cleaned_dataset.csv"
+clean_path = "data/cleaned_dataset.csv"
 forecast_path = "outputs/predictions/forecast_results.csv"
 if not os.path.exists(clean_path):
     st.warning("Cleaned data not found. Run `python main.py` in the VS Code terminal.")
